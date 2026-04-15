@@ -1,0 +1,14 @@
+# Dockerfile
+FROM jupyter/pyspark-notebook:latest
+
+# Instalar pacotes Python necessários
+RUN pip install --no-cache-dir \
+    papermill \
+    pandas \
+    azure-storage-blob \
+    azure-storage-file-datalake \
+    minio \
+    boto3 \
+    pyspark==3.5.1 \
+    faker \
+    kafka-python
